@@ -1,0 +1,110 @@
+review,rating,tanggal,review_clean,sentiment,sentiment_label,review_length,word_count
+"Rekomendasi banget, barang sesuai gambar top!",5,2024-07-28 00:00:00,rekomendasi banget barang sesuai gambar top,2,positif,43,6
+"Harga murah kualitas bagus, recommended!",4,2024-10-27 00:00:00,harga murah kualitas bagus recommended,2,positif,38,5
+Lumayan untuk harga segitu hmm,4,2024-10-23 00:00:00,lumayan untuk harga segitu hmm,2,positif,30,5
+"Pengiriman cepat, barang sesuai deskripsi Puas!",5,2024-10-06 00:00:00,pengiriman cepat barang sesuai deskripsi puas,2,positif,45,6
+"Ya gitu deh, sesuai harga",3,2024-06-27 00:00:00,ya gitu deh sesuai harga,1,netral,24,5
+"Packing rapi, barang tidak rusak Mantap!",5,2024-10-11 00:00:00,packing rapi barang tidak rusak mantap,2,positif,38,6
+Aplikasi sering error pas checkout,2,2024-10-06 00:00:00,aplikasi sering error pas checkout,0,negatif,34,5
+"Pengiriman super lama, seller lambat proses jelek!",1,2025-05-28 00:00:00,pengiriman super lama seller lambat proses jelek,0,negatif,48,7
+"Packing rapi, barang tidak rusak mantul!",5,2025-03-12 00:00:00,packing rapi barang tidak rusak mantul,2,positif,38,6
+Customer service tidak membantu sama sekali Kecewa!,1,2025-04-01 00:00:00,customer service tidak membantu sama sekali kecewa,0,negatif,50,7
+Cukup bagus tapi ada kekurangan sedikit hmm,3,2024-06-10 00:00:00,cukup bagus tapi ada kekurangan sedikit hmm,1,netral,43,7
+"Pertama kali beli di sini, lumayan ya gitu deh",2,2024-11-04 00:00:00,pertama kali beli di sini lumayan ya gitu deh,0,negatif,45,9
+"Ukuran tidak sesuai, mau retur susah",2,2024-11-17 00:00:00,ukuran tidak sesuai mau retur susah,0,negatif,35,6
+"Proses cepat, barang sesuai pesanan top!",4,2024-12-14 00:00:00,proses cepat barang sesuai pesanan top,2,positif,38,6
+"Pertama kali beli di sini, lumayan 🤷",4,2025-02-13 00:00:00,pertama kali beli di sini lumayan,2,positif,33,6
+Lumayan untuk harga segitu ya gitu deh,4,2024-10-02 00:00:00,lumayan untuk harga segitu ya gitu deh,2,positif,38,7
+Produk berkualitas dengan harga terjangkau mantul!,5,2024-06-13 00:00:00,produk berkualitas dengan harga terjangkau mantul,2,positif,49,6
+Pengalaman belanja yang menyenangkan senang sekali,5,2024-09-05 00:00:00,pengalaman belanja yang menyenangkan senang sekali,2,positif,50,6
+"Proses cepat, barang sesuai pesanan 👍",5,2024-12-20 00:00:00,proses cepat barang sesuai pesanan,2,positif,34,5
+"Kualitas premium, harga bersahabat Terima kasih!",5,2024-07-14 00:00:00,kualitas premium harga bersahabat terima kasih,2,positif,46,6
+"Barang bagus sesuai ekspektasi, thanks Puas!",5,2024-06-06 00:00:00,barang bagus sesuai ekspektasi thanks puas,2,positif,42,6
+"Seller tidak responsif, chat tidak dibalas 👎",1,2025-03-02 00:00:00,seller tidak responsif chat tidak dibalas,0,negatif,41,6
+"Seller curang, kirim barang salah Tidak rekomendasi",1,2024-06-25 00:00:00,seller curang kirim barang salah tidak rekomendasi,0,negatif,50,7
+"Pengiriman aman, packing bubble wrap ⭐⭐⭐⭐⭐",4,2025-05-09 00:00:00,pengiriman aman packing bubble wrap,2,positif,35,5
+"Recommended seller, barang ori top!",5,2025-04-30 00:00:00,recommended seller barang ori top,2,positif,33,5
+"Packing standar, barang sampai aman 🤷",3,2025-03-03 00:00:00,packing standar barang sampai aman,1,netral,34,5
+Kapok belanja online di sini Tidak rekomendasi,2,2025-05-16 00:00:00,kapok belanja online di sini tidak rekomendasi,0,negatif,46,7
+"Barang sampai dengan cepat, kualitas bagus! top!",5,2025-03-04 00:00:00,barang sampai dengan cepat kualitas bagus top,2,positif,45,7
+"Rekomendasi banget, barang sesuai gambar senang sekali",5,2024-12-03 00:00:00,rekomendasi banget barang sesuai gambar senang sekali,2,positif,53,7
+"Pengiriman aman, packing bubble wrap mantul!",5,2024-11-01 00:00:00,pengiriman aman packing bubble wrap mantul,2,positif,42,6
+Sudah bayar tapi barang tidak dikirim parah!,1,2025-03-02 00:00:00,sudah bayar tapi barang tidak dikirim parah,0,negatif,43,7
+Pengalaman belanja yang menyenangkan Terima kasih!,4,2024-08-23 00:00:00,pengalaman belanja yang menyenangkan terima kasih,2,positif,49,6
+"Sudah langganan di toko ini, selalu bagus mantul!",4,2024-09-17 00:00:00,sudah langganan di toko ini selalu bagus mantul,2,positif,47,8
+"Fast response seller, barang cepat sampai Mantap!",5,2024-08-01 00:00:00,fast response seller barang cepat sampai mantap,2,positif,47,7
+Barang cukup oke lah untuk harga segitu hmm,3,2024-12-03 00:00:00,barang cukup oke lah untuk harga segitu hmm,1,netral,43,8
+Respon seller sangat cepat dan ramah Terima kasih!,5,2024-06-23 00:00:00,respon seller sangat cepat dan ramah terima kasih,2,positif,49,8
+"Tidak seburuk yang ditakutkan, cukup oke",3,2024-10-17 00:00:00,tidak seburuk yang ditakutkan cukup oke,1,netral,39,6
+"Barangnya bagus banget, sesuai dengan yang diharapkan 👍",5,2024-06-08 00:00:00,barangnya bagus banget sesuai dengan yang diharapkan,2,positif,52,7
+Sangat puas dengan pembelian ini mantul!,5,2024-06-13 00:00:00,sangat puas dengan pembelian ini mantul,2,positif,39,6
+"Pengiriman normal, barang sesuai",3,2025-01-09 00:00:00,pengiriman normal barang sesuai,1,netral,31,4
+Pengalaman belanja yang menyenangkan 👍,5,2024-11-30 00:00:00,pengalaman belanja yang menyenangkan,2,positif,36,4
+"Suka banget sama barangnya, sesuai foto Mantap!",5,2025-04-27 00:00:00,suka banget sama barangnya sesuai foto mantap,2,positif,45,7
+"Harga promo sangat worth it, kualitas tetap bagus Mantap!",5,2024-09-17 00:00:00,harga promo sangat worth it kualitas tetap bagus mantap,2,positif,55,9
+"Proses cepat, barang sesuai pesanan Puas!",5,2025-01-16 00:00:00,proses cepat barang sesuai pesanan puas,2,positif,39,6
+Customer service tidak membantu sama sekali parah!,2,2025-04-30 00:00:00,customer service tidak membantu sama sekali parah,0,negatif,49,7
+"Pengiriman aman, packing bubble wrap 👍",5,2025-05-11 00:00:00,pengiriman aman packing bubble wrap,2,positif,35,5
+"Terima kasih seller, barang bagus top!",5,2025-02-09 00:00:00,terima kasih seller barang bagus top,2,positif,36,6
+"Seller curang, kirim barang salah Kecewa!",1,2024-11-16 00:00:00,seller curang kirim barang salah kecewa,0,negatif,39,6
+Produk expired yang dikirim jelek!,1,2024-06-12 00:00:00,produk expired yang dikirim jelek,0,negatif,33,5
+Sudah berkali-kali order dan selalu memuaskan Puas!,5,2025-03-04 00:00:00,sudah berkalikali order dan selalu memuaskan puas,2,positif,49,7
+Harga mahal tapi kualitas murahan 👎,1,2024-07-15 00:00:00,harga mahal tapi kualitas murahan,0,negatif,33,5
+"Sudah langganan di toko ini, selalu bagus Terima kasih!",5,2025-05-07 00:00:00,sudah langganan di toko ini selalu bagus terima kasih,2,positif,53,9
+Agak lama tapi ya sudahlah 🤷,3,2024-08-14 00:00:00,agak lama tapi ya sudahlah,1,netral,26,5
+"Packing standar, barang sampai aman",3,2024-09-28 00:00:00,packing standar barang sampai aman,1,netral,34,5
+"Pengiriman super lama, seller lambat proses Kecewa!",1,2024-10-01 00:00:00,pengiriman super lama seller lambat proses kecewa,0,negatif,49,7
+Barang yang diterima beda jauh dari foto 😠,1,2024-06-10 00:00:00,barang yang diterima beda jauh dari foto,0,negatif,40,7
+"Packing tidak rapi, barang penyok 😠",1,2025-03-12 00:00:00,packing tidak rapi barang penyok,0,negatif,32,5
+"Pelayanan memuaskan, terima kasih Terima kasih!",4,2025-01-15 00:00:00,pelayanan memuaskan terima kasih terima kasih,2,positif,45,6
+"Seller tidak responsif, chat tidak dibalas Kecewa!",1,2024-11-08 00:00:00,seller tidak responsif chat tidak dibalas kecewa,0,negatif,48,7
+"Packaging sangat aman, barang terlindungi dengan baik top!",4,2024-12-03 00:00:00,packaging sangat aman barang terlindungi dengan baik top,2,positif,56,8
+Tidak worth it sama sekali 😠,1,2025-01-29 00:00:00,tidak worth it sama sekali,0,negatif,26,5
+"Barang sudah diterima, belum dicoba ya gitu deh",2,2024-10-04 00:00:00,barang sudah diterima belum dicoba ya gitu deh,0,negatif,46,8
+Sangat puas dengan pembelian ini 👍,5,2024-07-25 00:00:00,sangat puas dengan pembelian ini,2,positif,32,5
+"Barang hilang di pengiriman, tidak ada ganti jelek!",1,2024-09-20 00:00:00,barang hilang di pengiriman tidak ada ganti jelek,0,negatif,49,8
+Sudah berkali-kali order dan selalu memuaskan ⭐⭐⭐⭐⭐,5,2024-11-04 00:00:00,sudah berkalikali order dan selalu memuaskan,2,positif,44,6
+"Packing tidak rapi, barang penyok Kecewa!",1,2024-10-26 00:00:00,packing tidak rapi barang penyok kecewa,0,negatif,39,6
+Mantap! Barang original dan cepat sampai mantul!,5,2024-08-18 00:00:00,mantap barang original dan cepat sampai mantul,2,positif,46,7
+"Seller terbaik, barang oke punya mantul!",5,2024-07-04 00:00:00,seller terbaik barang oke punya mantul,2,positif,38,6
+"Seller terbaik, barang oke punya 👍",5,2024-09-25 00:00:00,seller terbaik barang oke punya,2,positif,31,5
+Menyesal beli di sini Tidak rekomendasi,2,2024-11-20 00:00:00,menyesal beli di sini tidak rekomendasi,0,negatif,39,6
+"Barangnya bagus banget, sesuai dengan yang diharapkan senang sekali",5,2025-03-26 00:00:00,barangnya bagus banget sesuai dengan yang diharapkan senang sekali,2,positif,66,9
+"Sudah langganan di toko ini, selalu bagus ⭐⭐⭐⭐⭐",5,2024-08-21 00:00:00,sudah langganan di toko ini selalu bagus,2,positif,40,7
+Menyesal beli di sini parah!,1,2024-08-30 00:00:00,menyesal beli di sini parah,0,negatif,27,5
+"Pelayanan memuaskan, terima kasih Puas!",5,2024-09-18 00:00:00,pelayanan memuaskan terima kasih puas,2,positif,37,5
+Menyesal beli di sini Kecewa!,2,2025-03-28 00:00:00,menyesal beli di sini kecewa,0,negatif,28,5
+Barang datang lebih cepat dari estimasi Puas!,5,2025-05-27 00:00:00,barang datang lebih cepat dari estimasi puas,2,positif,44,7
+"Suka banget sama barangnya, sesuai foto 👍",5,2024-06-03 00:00:00,suka banget sama barangnya sesuai foto,2,positif,38,6
+Sangat puas dengan pembelian ini senang sekali,5,2024-08-22 00:00:00,sangat puas dengan pembelian ini senang sekali,2,positif,46,7
+Standar aja sih menurutku 🤷,4,2024-07-21 00:00:00,standar aja sih menurutku,2,positif,25,4
+Sangat puas dengan pembelian ini top!,5,2024-06-14 00:00:00,sangat puas dengan pembelian ini top,2,positif,36,6
+Sudah berkali-kali order dan selalu memuaskan top!,5,2024-12-27 00:00:00,sudah berkalikali order dan selalu memuaskan top,2,positif,48,7
+"Biasa aja sih, nothing special ya gitu deh",3,2025-01-11 00:00:00,biasa aja sih nothing special ya gitu deh,1,netral,41,8
+"Pengiriman lama sekali, sudah 2 minggu jelek!",2,2025-04-29 00:00:00,pengiriman lama sekali sudah minggu jelek,0,negatif,41,6
+Barang yang diterima beda jauh dari foto parah!,2,2024-06-10 00:00:00,barang yang diterima beda jauh dari foto parah,0,negatif,46,8
+Sudah bayar tapi barang tidak dikirim,1,2024-07-27 00:00:00,sudah bayar tapi barang tidak dikirim,0,negatif,37,6
+Sudah bayar tapi barang tidak dikirim Kecewa!,1,2024-11-12 00:00:00,sudah bayar tapi barang tidak dikirim kecewa,0,negatif,44,7
+"Rekomendasi banget, barang sesuai gambar Puas!",5,2024-09-07 00:00:00,rekomendasi banget barang sesuai gambar puas,2,positif,44,6
+"Seller curang, kirim barang salah jelek!",1,2025-02-06 00:00:00,seller curang kirim barang salah jelek,0,negatif,38,6
+"Pengiriman super lama, seller lambat proses 👎",1,2025-01-19 00:00:00,pengiriman super lama seller lambat proses,0,negatif,42,6
+"Pengiriman normal, barang sesuai ya gitu deh",4,2024-06-11 00:00:00,pengiriman normal barang sesuai ya gitu deh,2,positif,43,7
+Agak lama tapi ya sudahlah biasa,4,2024-07-17 00:00:00,agak lama tapi ya sudahlah biasa,2,positif,32,6
+"Seller terbaik, barang oke punya top!",5,2025-02-09 00:00:00,seller terbaik barang oke punya top,2,positif,35,6
+"Suka sekali, pasti order lagi mantul!",4,2025-04-23 00:00:00,suka sekali pasti order lagi mantul,2,positif,35,6
+"Packing rapi, barang tidak rusak Puas!",5,2024-07-19 00:00:00,packing rapi barang tidak rusak puas,2,positif,36,6
+"Barang sudah sampai, thanks 🤷",3,2024-10-13 00:00:00,barang sudah sampai thanks,1,netral,26,4
+Sudah komplain tapi tidak ditanggapi,1,2025-01-11 00:00:00,sudah komplain tapi tidak ditanggapi,0,negatif,36,5
+Kapok belanja online di sini,1,2024-07-09 00:00:00,kapok belanja online di sini,0,negatif,28,5
+"So so lah, not bad not good biasa",3,2024-07-04 00:00:00,so so lah not bad not good biasa,1,netral,32,8
+"Packaging sangat aman, barang terlindungi dengan baik Mantap!",4,2024-10-17 00:00:00,packaging sangat aman barang terlindungi dengan baik mantap,2,positif,59,8
+Customer service tidak membantu sama sekali 😠,1,2024-11-10 00:00:00,customer service tidak membantu sama sekali,0,negatif,43,6
+Sudah komplain tapi tidak ditanggapi jelek!,1,2025-02-18 00:00:00,sudah komplain tapi tidak ditanggapi jelek,0,negatif,42,6
+Sudah komplain tapi tidak ditanggapi 👎,2,2024-09-19 00:00:00,sudah komplain tapi tidak ditanggapi,0,negatif,36,5
+"Sesuai harga, jangan berharap lebih 🤷",3,2024-12-30 00:00:00,sesuai harga jangan berharap lebih,1,netral,34,5
+Refund prosesnya lama dan ribet sekali jelek!,1,2024-12-07 00:00:00,refund prosesnya lama dan ribet sekali jelek,0,negatif,44,7
+Tidak worth it sama sekali,1,2024-08-06 00:00:00,tidak worth it sama sekali,0,negatif,26,5
+"Seller curang, kirim barang salah 😠",2,2025-01-06 00:00:00,seller curang kirim barang salah,0,negatif,32,5
+"Recommended seller, barang ori Terima kasih!",4,2024-11-09 00:00:00,recommended seller barang ori terima kasih,2,positif,42,6
+Seller ramah dan barang original,5,2025-04-28 00:00:00,seller ramah dan barang original,2,positif,32,5
+Kapok belanja online di sini Kecewa!,1,2025-04-23 00:00:00,kapok belanja online di sini kecewa,0,negatif,35,6

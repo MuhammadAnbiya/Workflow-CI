@@ -1,0 +1,83 @@
+name: ML Training CI Pipeline
+
+# Trigger: push ke branch main, perubahan pada MLProject, atau manual
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'MLProject/**'
+  workflow_dispatch:
+    inputs:
+      max_features:
+        description: 'Jumlah fitur TF-IDF maksimum'
+        required: false
+        default: '5000'
+      c_value:
+        description: 'Regularization parameter C'
+        required: false
+        default: '1.0'
+
+jobs:
+  train-model:
+    runs-on: ubuntu-latest
+
+    steps:
+      # ---- Step 1: Checkout Repository ----
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # ---- Step 2: Setup Python ----
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # ---- Step 3: Install Dependencies ----
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas==2.2.2 numpy==1.26.4 scikit-learn==1.5.1 mlflow==2.19.0
+
+      # ---- Step 4: Run MLflow Project Training ----
+      - name: Run Model Training
+        working-directory: MLProject
+        run: |
+          python modelling.py \
+            --max-features ${{ github.event.inputs.max_features || '5000' }} \
+            --c-value ${{ github.event.inputs.c_value || '1.0' }}
+
+      # ---- Step 5: List Artifacts ----
+      - name: List Generated Artifacts
+        working-directory: MLProject
+        run: |
+          echo "=== Output Artifacts ==="
+          ls -la output/ || echo "No output directory"
+          echo ""
+          echo "=== MLruns ==="
+          ls -la mlruns/ || echo "No mlruns directory"
+
+      # ---- Step 6: Upload Artifacts ke GitHub ----
+      - name: Upload Model Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: model-artifacts-${{ github.sha }}
+          path: |
+            MLProject/output/
+            MLProject/mlruns/
+          retention-days: 30
+
+      # ---- Step 7: Commit Artifacts ke Repository ----
+      - name: Commit Artifacts to Repository
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          
+          # Tambahkan output artifacts
+          git add MLProject/output/ || true
+          
+          # Commit jika ada perubahan
+          git diff --quiet && git diff --staged --quiet || \
+            (git commit -m "CI: Update model artifacts [skip ci]" && git push)

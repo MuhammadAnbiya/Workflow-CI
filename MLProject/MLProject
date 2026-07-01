@@ -1,0 +1,19 @@
+name: sentiment_analysis_training
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      max_features: {type: int, default: 5000}
+      c_value: {type: float, default: 1.0}
+      max_iter: {type: int, default: 1000}
+      train_data: {type: str, default: "dataset_preprocessing/train_data.csv"}
+      test_data: {type: str, default: "dataset_preprocessing/test_data.csv"}
+    command: >
+      python modelling.py
+        --max-features {max_features}
+        --c-value {c_value}
+        --max-iter {max_iter}
+        --train-data {train_data}
+        --test-data {test_data}
